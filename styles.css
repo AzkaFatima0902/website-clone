@@ -1,0 +1,68 @@
+/* styles.css — simple & basic (student-style) */
+
+/* Reset-ish */
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+
+.container { width: 95%; max-width: 1100px; margin: 0 auto; }
+
+/* Header */
+.site-header { background: #fff; border-bottom: 1px solid #eee; position: sticky; top: 0; z-index: 10; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; }
+.logo { height: 22px; }
+
+/* Simple nav */
+.main-nav a { margin-left: 18px; text-decoration: none; color: #111; font-size: 14px; }
+.main-nav a:hover { text-decoration: underline; }
+
+/* Hero */
+.hero { position: relative; margin-top: 18px; border-radius: 8px; overflow: hidden; background: #f5f5f7; }
+.hero-img { width: 100%; height: auto; display: block; object-fit: cover; }
+
+/* overlay text box on hero */
+.hero-text {
+  position: absolute;
+  left: 40px;
+  top: 40px;
+  color: #111;
+  background: rgba(255,255,255,0.6); /* subtle backing so text visible */
+  padding: 18px 22px;
+  border-radius: 8px;
+  max-width: 360px;
+}
+.hero-text h1 { font-size: 36px; margin-bottom: 6px; }
+.hero-text p { margin-bottom: 12px; color: #333; }
+
+/* buttons */
+.btn {
+  display: inline-block;
+  padding: 8px 14px;
+  margin-right: 8px;
+  border-radius: 6px;
+  text-decoration: none;
+  background: #0071e3;
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+}
+.btn.outline { background: transparent; color: #0071e3; border: 1px solid #0071e3; }
+
+/* Products grid */
+.products { display: flex; gap: 18px; margin: 28px auto; }
+.product-card { background: #fff; padding: 14px; border-radius: 8px; text-align: center; flex: 1; border: 1px solid #eee; }
+.product-card img { width: 100%; height: 160px; object-fit: cover; border-radius: 6px; margin-bottom: 12px; }
+.product-card h3 { margin-bottom: 6px; font-size: 18px; }
+.small-link { text-decoration: none; color: #0071e3; font-size: 14px; }
+
+/* Footer */
+.site-footer { margin-top: 32px; padding: 18px 0; background: #fafafa; border-top: 1px solid #eee; }
+.site-footer p { color: #666; font-size: 14px; display: inline-block; }
+.footer-nav { float: right; }
+.footer-nav a { margin-left: 16px; color: #666; text-decoration: none; font-size: 14px; }
+
+/* Responsive small screens */
+@media (max-width: 760px) {
+  .main-nav { display: none; } /* keep simple */
+  .hero-text { left: 12px; right: 12px; top: 12px; max-width: none; }
+  .products { flex-direction: column; }
+  .footer-nav { float: none; margin-top: 8px; }
+}
